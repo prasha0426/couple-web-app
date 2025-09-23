@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778439337294",
+    "project_id": "couple-web-app",
+    "storage_bucket": "couple-web-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778439337294:android:b72e7f3e9981ee9735aa1f",
+        "android_client_info": {
+          "package_name": "com.example.couple_web_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpudkylQnvDwO3slzzqdu831oR2eJhIUQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
